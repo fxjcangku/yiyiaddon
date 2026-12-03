@@ -19,13 +19,13 @@
 <a href="https://github.com/fxjcangku/yiyiaddon/releases/latest#gh-light-mode-only">
   <picture>
     <source media="(max-width: 640px)" srcset="展示资源/theme/brand-compact-light.svg?v=1.6-1b77cb17">
-    <img src="展示资源/theme/brand-light.svg?v=1.6-1d667906" width="100%" alt="yiyiaddon · 独立 Fabric 客户端模组。最新正式版 1.6；Minecraft 1.21.11 / 26.1.2 / 26.2 / 26.3。Windows x64 正式版可下载；Mac x64（实际 ARM64） · 正式版可下载。">
+    <img src="展示资源/theme/brand-light.svg?v=1.6-4cfb58c6" width="100%" alt="yiyiaddon · 独立 Fabric 客户端模组。最新正式版 1.6；Minecraft 1.21.11 / 26.1.2 / 26.2 / 26.3。Windows x64 正式版可下载；Mac x64（实际 ARM64） · 正式版可下载。">
   </picture>
 </a>
 <a href="https://github.com/fxjcangku/yiyiaddon/releases/latest#gh-dark-mode-only">
   <picture>
     <source media="(max-width: 640px)" srcset="展示资源/theme/brand-compact-dark.svg?v=1.6-313c21a7">
-    <img src="展示资源/theme/brand-dark.svg?v=1.6-f2a194fb" width="100%" alt="yiyiaddon · 独立 Fabric 客户端模组。最新正式版 1.6；Minecraft 1.21.11 / 26.1.2 / 26.2 / 26.3。Windows x64 正式版可下载；Mac x64（实际 ARM64） · 正式版可下载。">
+    <img src="展示资源/theme/brand-dark.svg?v=1.6-08f41c6e" width="100%" alt="yiyiaddon · 独立 Fabric 客户端模组。最新正式版 1.6；Minecraft 1.21.11 / 26.1.2 / 26.2 / 26.3。Windows x64 正式版可下载；Mac x64（实际 ARM64） · 正式版可下载。">
   </picture>
 </a>
 <!-- homepage:brand:end -->
