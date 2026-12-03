@@ -44,13 +44,26 @@
   <a href="https://github.com/fxjcangku/yiyiaddon/issues#gh-light-mode-only"><img src="展示资源/theme/nav-feedback-light.svg?v=d32fd15a" width="160" alt="问题反馈"></a><a href="https://github.com/fxjcangku/yiyiaddon/issues#gh-dark-mode-only"><img src="展示资源/theme/nav-feedback-dark.svg?v=b0d01d0b" width="160" alt="问题反馈"></a>
 </p>
 
+<!-- homepage:release-1.6:start -->
+### 1.6 正式更新
+
+[![1.6 星露谷农场主视觉](展示资源/yiyiaddon-1.6-banner.jpg)](https://github.com/fxjcangku/yiyiaddon/releases/tag/v1.6)
+
+1. **星露谷云端配置与定点农场**：云端页签、多节点识别、植物学习与农田工作流升级。
+2. **定时任务 全新独立模块**：每日、单次、倒计时和循环计划，定时开关模块、运行指令与发送消息。
+3. **农场搬运与自动附魔**：新增搬运小人巡收与换盒，完善分类书箱、混合词条和漏斗回执。
+4. **地图画与游戏内更新**：自动打怪、旧画改图；玩家点击下载后校验、换包并自动重启。
+
+[查看完整 1.6 更新说明](https://github.com/fxjcangku/yiyiaddon/releases/tag/v1.6)
+<!-- homepage:release-1.6:end -->
+
 ### 模组简介
 
 **yiyiaddon** 是《我的世界》Java 版的自动化模组，基于 Fabric，将常用自动化操作集中到中文界面。
 
 - **核心玩法**：星露谷农场、星露谷钓鱼、全自动地图画（地毯与平面方块）
 - **日常作业**：自动挖矿、自动附魔、物资补给、分类卸货
-- **任务管理**：任务通知、运行统计、按服务器保存配置
+- **任务管理**：定时任务、任务通知、运行统计、按服务器保存配置
 
 **支持系统**：Windows x64 · Mac x64
 
