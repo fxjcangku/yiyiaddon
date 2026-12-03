@@ -18,14 +18,14 @@
 <!-- homepage:brand:start -->
 <a href="https://github.com/fxjcangku/yiyiaddon/releases/latest#gh-light-mode-only">
   <picture>
-    <source media="(max-width: 640px)" srcset="展示资源/theme/brand-compact-light.svg?v=1.5.5-9cfaae6b">
-    <img src="展示资源/theme/brand-light.svg?v=1.5.5-80936812" width="100%" alt="yiyiaddon · 独立 Fabric 客户端模组。最新正式版 1.5.5；Minecraft 1.21.11 / 26.1.2 / 26.2 / 26.3。Windows x64 正式版可下载；Mac x64（实际 ARM64） · 正式版可下载。">
+    <source media="(max-width: 640px)" srcset="展示资源/theme/brand-compact-light.svg?v=1.6-1b77cb17">
+    <img src="展示资源/theme/brand-light.svg?v=1.6-1d667906" width="100%" alt="yiyiaddon · 独立 Fabric 客户端模组。最新正式版 1.6；Minecraft 1.21.11 / 26.1.2 / 26.2 / 26.3。Windows x64 正式版可下载；Mac x64（实际 ARM64） · 正式版可下载。">
   </picture>
 </a>
 <a href="https://github.com/fxjcangku/yiyiaddon/releases/latest#gh-dark-mode-only">
   <picture>
-    <source media="(max-width: 640px)" srcset="展示资源/theme/brand-compact-dark.svg?v=1.5.5-40fc6218">
-    <img src="展示资源/theme/brand-dark.svg?v=1.5.5-b5dd1b56" width="100%" alt="yiyiaddon · 独立 Fabric 客户端模组。最新正式版 1.5.5；Minecraft 1.21.11 / 26.1.2 / 26.2 / 26.3。Windows x64 正式版可下载；Mac x64（实际 ARM64） · 正式版可下载。">
+    <source media="(max-width: 640px)" srcset="展示资源/theme/brand-compact-dark.svg?v=1.6-313c21a7">
+    <img src="展示资源/theme/brand-dark.svg?v=1.6-f2a194fb" width="100%" alt="yiyiaddon · 独立 Fabric 客户端模组。最新正式版 1.6；Minecraft 1.21.11 / 26.1.2 / 26.2 / 26.3。Windows x64 正式版可下载；Mac x64（实际 ARM64） · 正式版可下载。">
   </picture>
 </a>
 <!-- homepage:brand:end -->
@@ -83,7 +83,7 @@
 ### <img src="展示资源/icons/octicons/download-24.svg?v=b106e607" width="24" height="24" alt=""> 下载与安装
 
 <!-- homepage:downloads:start -->
-当前正式版 **1.5.5** · 选择与你的 Minecraft 版本一致的安装包。
+当前正式版 **1.6** · 选择与你的 Minecraft 版本一致的安装包。
 
 **Windows x64 与 Mac x64 分别下载** · 每个按钮只对应同一游戏版本与同一正式 Release 的真实附件 缺失平台保持待发布
 
@@ -93,20 +93,20 @@
 <table align="center">
 <tbody><tr>
 <td width="25%" valign="top">
-<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.5.5/yiyiaddon-1.5.5-1.21.11-win64.jar#gh-light-mode-only"><img src="展示资源/theme/download-1.5.5-1.21.11-windows-light.svg?v=af42e327" width="220" alt="下载 Windows x64 · Minecraft 1.21.11 · yiyiaddon 1.5.5"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.5.5/yiyiaddon-1.5.5-1.21.11-win64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-1.5.5-1.21.11-windows-dark.svg?v=85ae0d4a" width="220" alt="下载 Windows x64 · Minecraft 1.21.11 · yiyiaddon 1.5.5"></a><br>
-<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.5.5/yiyiaddon-1.5.5-1.21.11-mac64.jar#gh-light-mode-only"><img src="展示资源/theme/download-1.5.5-1.21.11-mac-light.svg?v=80f473ed" width="220" alt="下载 Mac x64 · Minecraft 1.21.11 · yiyiaddon 1.5.5 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.5.5/yiyiaddon-1.5.5-1.21.11-mac64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-1.5.5-1.21.11-mac-dark.svg?v=b95325a0" width="220" alt="下载 Mac x64 · Minecraft 1.21.11 · yiyiaddon 1.5.5 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a>
+<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.6/yiyiaddon-1.6-1.21.11-win64.jar#gh-light-mode-only"><img src="展示资源/theme/download-1.6-1.21.11-windows-light.svg?v=60e405be" width="220" alt="下载 Windows x64 · Minecraft 1.21.11 · yiyiaddon 1.6"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.6/yiyiaddon-1.6-1.21.11-win64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-1.6-1.21.11-windows-dark.svg?v=2a3c3507" width="220" alt="下载 Windows x64 · Minecraft 1.21.11 · yiyiaddon 1.6"></a><br>
+<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.6/yiyiaddon-1.6-1.21.11-mac64.jar#gh-light-mode-only"><img src="展示资源/theme/download-1.6-1.21.11-mac-light.svg?v=5eb905e8" width="220" alt="下载 Mac x64 · Minecraft 1.21.11 · yiyiaddon 1.6 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.6/yiyiaddon-1.6-1.21.11-mac64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-1.6-1.21.11-mac-dark.svg?v=a4249d67" width="220" alt="下载 Mac x64 · Minecraft 1.21.11 · yiyiaddon 1.6 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a>
 </td>
 <td width="25%" valign="top">
-<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.5.5/yiyiaddon-1.5.5-26.1.2-win64.jar#gh-light-mode-only"><img src="展示资源/theme/download-1.5.5-26.1.2-windows-light.svg?v=5a4d46be" width="220" alt="下载 Windows x64 · Minecraft 26.1.2 · yiyiaddon 1.5.5"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.5.5/yiyiaddon-1.5.5-26.1.2-win64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-1.5.5-26.1.2-windows-dark.svg?v=fb8f82ef" width="220" alt="下载 Windows x64 · Minecraft 26.1.2 · yiyiaddon 1.5.5"></a><br>
-<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.5.5/yiyiaddon-1.5.5-26.1.2-mac64.jar#gh-light-mode-only"><img src="展示资源/theme/download-1.5.5-26.1.2-mac-light.svg?v=374e5144" width="220" alt="下载 Mac x64 · Minecraft 26.1.2 · yiyiaddon 1.5.5 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.5.5/yiyiaddon-1.5.5-26.1.2-mac64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-1.5.5-26.1.2-mac-dark.svg?v=d5d58bd6" width="220" alt="下载 Mac x64 · Minecraft 26.1.2 · yiyiaddon 1.5.5 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a>
+<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.6/yiyiaddon-1.6-26.1.2-win64.jar#gh-light-mode-only"><img src="展示资源/theme/download-1.6-26.1.2-windows-light.svg?v=dba0b857" width="220" alt="下载 Windows x64 · Minecraft 26.1.2 · yiyiaddon 1.6"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.6/yiyiaddon-1.6-26.1.2-win64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-1.6-26.1.2-windows-dark.svg?v=09c07680" width="220" alt="下载 Windows x64 · Minecraft 26.1.2 · yiyiaddon 1.6"></a><br>
+<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.6/yiyiaddon-1.6-26.1.2-mac64.jar#gh-light-mode-only"><img src="展示资源/theme/download-1.6-26.1.2-mac-light.svg?v=b5d51086" width="220" alt="下载 Mac x64 · Minecraft 26.1.2 · yiyiaddon 1.6 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.6/yiyiaddon-1.6-26.1.2-mac64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-1.6-26.1.2-mac-dark.svg?v=6680cb3c" width="220" alt="下载 Mac x64 · Minecraft 26.1.2 · yiyiaddon 1.6 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a>
 </td>
 <td width="25%" valign="top">
-<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.5.5/yiyiaddon-1.5.5-26.2-win64.jar#gh-light-mode-only"><img src="展示资源/theme/download-1.5.5-26.2-windows-light.svg?v=b45c7e1c" width="220" alt="下载 Windows x64 · Minecraft 26.2 · yiyiaddon 1.5.5"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.5.5/yiyiaddon-1.5.5-26.2-win64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-1.5.5-26.2-windows-dark.svg?v=1b01ae3e" width="220" alt="下载 Windows x64 · Minecraft 26.2 · yiyiaddon 1.5.5"></a><br>
-<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.5.5/yiyiaddon-1.5.5-26.2-mac64.jar#gh-light-mode-only"><img src="展示资源/theme/download-1.5.5-26.2-mac-light.svg?v=b8eb5d42" width="220" alt="下载 Mac x64 · Minecraft 26.2 · yiyiaddon 1.5.5 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.5.5/yiyiaddon-1.5.5-26.2-mac64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-1.5.5-26.2-mac-dark.svg?v=5cbeab5d" width="220" alt="下载 Mac x64 · Minecraft 26.2 · yiyiaddon 1.5.5 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a>
+<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.6/yiyiaddon-1.6-26.2-win64.jar#gh-light-mode-only"><img src="展示资源/theme/download-1.6-26.2-windows-light.svg?v=8f9f7dfd" width="220" alt="下载 Windows x64 · Minecraft 26.2 · yiyiaddon 1.6"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.6/yiyiaddon-1.6-26.2-win64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-1.6-26.2-windows-dark.svg?v=f82a2370" width="220" alt="下载 Windows x64 · Minecraft 26.2 · yiyiaddon 1.6"></a><br>
+<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.6/yiyiaddon-1.6-26.2-mac64.jar#gh-light-mode-only"><img src="展示资源/theme/download-1.6-26.2-mac-light.svg?v=879b55f6" width="220" alt="下载 Mac x64 · Minecraft 26.2 · yiyiaddon 1.6 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.6/yiyiaddon-1.6-26.2-mac64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-1.6-26.2-mac-dark.svg?v=8248fa5f" width="220" alt="下载 Mac x64 · Minecraft 26.2 · yiyiaddon 1.6 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a>
 </td>
 <td width="25%" valign="top">
-<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.5.5/yiyiaddon-1.5.5-26.3-win64.jar#gh-light-mode-only"><img src="展示资源/theme/download-1.5.5-26.3-windows-light.svg?v=288bd97a" width="220" alt="下载 Windows x64 · Minecraft 26.3 · yiyiaddon 1.5.5"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.5.5/yiyiaddon-1.5.5-26.3-win64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-1.5.5-26.3-windows-dark.svg?v=9e2d9e65" width="220" alt="下载 Windows x64 · Minecraft 26.3 · yiyiaddon 1.5.5"></a><br>
-<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.5.5/yiyiaddon-1.5.5-26.3-mac64.jar#gh-light-mode-only"><img src="展示资源/theme/download-1.5.5-26.3-mac-light.svg?v=1f6e6cb7" width="220" alt="下载 Mac x64 · Minecraft 26.3 · yiyiaddon 1.5.5 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.5.5/yiyiaddon-1.5.5-26.3-mac64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-1.5.5-26.3-mac-dark.svg?v=bead23df" width="220" alt="下载 Mac x64 · Minecraft 26.3 · yiyiaddon 1.5.5 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a>
+<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.6/yiyiaddon-1.6-26.3-win64.jar#gh-light-mode-only"><img src="展示资源/theme/download-1.6-26.3-windows-light.svg?v=545f0f6b" width="220" alt="下载 Windows x64 · Minecraft 26.3 · yiyiaddon 1.6"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.6/yiyiaddon-1.6-26.3-win64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-1.6-26.3-windows-dark.svg?v=c0ddd05d" width="220" alt="下载 Windows x64 · Minecraft 26.3 · yiyiaddon 1.6"></a><br>
+<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.6/yiyiaddon-1.6-26.3-mac64.jar#gh-light-mode-only"><img src="展示资源/theme/download-1.6-26.3-mac-light.svg?v=43892eb4" width="220" alt="下载 Mac x64 · Minecraft 26.3 · yiyiaddon 1.6 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.6/yiyiaddon-1.6-26.3-mac64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-1.6-26.3-mac-dark.svg?v=c99fca1c" width="220" alt="下载 Mac x64 · Minecraft 26.3 · yiyiaddon 1.6 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a>
 </td>
 </tr></tbody>
 </table>
@@ -116,8 +116,8 @@
 **Mac x64** 是页面展示名，实际支持 **macOS ARM64**，请使用 **ARM64 Java**；Intel Mac 不在当前支持范围。请按上方各游戏版本标注的平台下载安装包；仅标注 Windows x64 的附件不适用于 Mac。完整要求见 [安装指南](安装指南.md)。
 
 <p align="center">
-<a href="安装指南.md#gh-light-mode-only"><picture><source media="(max-width: 640px)" srcset="展示资源/theme/panel-environment-platforms-compact-light.svg?v=1.5.5-cb2ba3e2"><img src="展示资源/theme/panel-environment-platforms-light.svg?v=1.5.5-eb8480c1" width="100%" alt="Windows x64 正式版可下载；Mac x64（实际 ARM64） · 正式版可下载。Fabric Loader 0.19.5+；Minecraft 1.21.11 使用 Java 21，26 系列使用 Java 25；Mac 需 ARM64 Java。"></picture></a>
-<a href="安装指南.md#gh-dark-mode-only"><picture><source media="(max-width: 640px)" srcset="展示资源/theme/panel-environment-platforms-compact-dark.svg?v=1.5.5-ca3c9ca8"><img src="展示资源/theme/panel-environment-platforms-dark.svg?v=1.5.5-9a233f39" width="100%" alt="Windows x64 正式版可下载；Mac x64（实际 ARM64） · 正式版可下载。Fabric Loader 0.19.5+；Minecraft 1.21.11 使用 Java 21，26 系列使用 Java 25；Mac 需 ARM64 Java。"></picture></a>
+<a href="安装指南.md#gh-light-mode-only"><picture><source media="(max-width: 640px)" srcset="展示资源/theme/panel-environment-platforms-compact-light.svg?v=1.6-cb2ba3e2"><img src="展示资源/theme/panel-environment-platforms-light.svg?v=1.6-eb8480c1" width="100%" alt="Windows x64 正式版可下载；Mac x64（实际 ARM64） · 正式版可下载。Fabric Loader 0.19.5+；Minecraft 1.21.11 使用 Java 21，26 系列使用 Java 25；Mac 需 ARM64 Java。"></picture></a>
+<a href="安装指南.md#gh-dark-mode-only"><picture><source media="(max-width: 640px)" srcset="展示资源/theme/panel-environment-platforms-compact-dark.svg?v=1.6-ca3c9ca8"><img src="展示资源/theme/panel-environment-platforms-dark.svg?v=1.6-9a233f39" width="100%" alt="Windows x64 正式版可下载；Mac x64（实际 ARM64） · 正式版可下载。Fabric Loader 0.19.5+；Minecraft 1.21.11 使用 Java 21，26 系列使用 Java 25；Mac 需 ARM64 Java。"></picture></a>
 </p>
 
 #### <img src="展示资源/icons/octicons/package-24.svg?v=3fe57ae5" width="24" height="24" alt=""> 三步完成安装
