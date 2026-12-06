@@ -28,7 +28,7 @@ const variants = [
   { name: 'wide', width: 1120, height: 520, output: 'yiyiaddon-module-cover-mac.gif' },
   { name: 'compact', width: 640, height: 720, output: 'yiyiaddon-module-cover-compact-mac.gif' }
 ].filter(variant => !variantName || variant.name === variantName);
-const versions = '1.21.11 / 26.1.2 / 26.2 / 26.3';
+const versions = '1.21.11 / 26.2 / 26.3';
 const cards = [
   ['farm', '星露谷农场', '识别作物 · 四季规划 · 自动照料'],
   ['fish', '自动钓鱼', '状态预测 · 收竿判定 · 背包兼容'],
@@ -189,7 +189,7 @@ function renderFrame(sceneUrl, index, variant) {
   const p = index/(frameCount-1), transition = clamp((p-.52)/.18), flatPhase = clamp((p-.66)/.18);
   const { width:w,height:h } = variant;
   const wipeOpacity = transition < .04 ? 0 : 1-Math.abs(transition-.5)*2;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">${defs(w,h)}<g clip-path="url(#coverClip)">${rect(0,0,w,h,'#071018')}
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, Microsoft YaHei, sans-serif">${defs(w,h)}<g clip-path="url(#coverClip)">${rect(0,0,w,h,'#071018')}
     <g opacity="${fmt(1-transition)}">${worldLayer(sceneUrl,p,variant)}</g>
     ${rect((-90+transition*180)*w/100,0,w,h,'url(#wipe)',`opacity="${fmt(wipeOpacity)}"`)}
     <g opacity="${fmt(flatPhase)}">${flatLayer(flatPhase,variant)}</g>
