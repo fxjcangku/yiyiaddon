@@ -1,6 +1,6 @@
 /** 公开发行的安装附件识别；不请求网络，不创建附件或下载地址。 */
 export const repository = 'https://github.com/fxjcangku/yiyiaddon';
-export const games = Object.freeze(['1.21.11', '26.1.2', '26.2', '26.3']);
+export const games = Object.freeze(['1.21.11', '26.2', '26.3']);
 export const platformNames = Object.freeze({ 'windows-x64': 'Windows x64', 'mac-arm64': 'Mac x64' });
 
 export function isPublishedRelease(release, { includePrerelease = false } = {}) {
@@ -114,7 +114,7 @@ export function requireDualPlatformRelease(release, requiredGames = games, optio
     }
   }
   if (release.assets.length !== requiredGames.length * 2) {
-    throw new Error(`${release.tag_name} 发布附件必须恰好为四版本八个独立 JAR`);
+    throw new Error(`${release.tag_name} 发布附件必须恰好为 ${requiredGames.length} 版本 ${requiredGames.length * 2} 个独立 JAR`);
   }
   return pairs.filter(pair => requiredGames.includes(pair.game));
 }

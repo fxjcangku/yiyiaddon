@@ -36,8 +36,8 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/releases/latest" > "$RUNNER_TEMP/homepage-latest.json"
           gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/releases?per_page=100" > "$RUNNER_TEMP/homepage-catalog.json"
           node ".github/工具/更新公开首页.mjs" --latest "$RUNNER_TEMP/homepage-latest.json" --catalog "$RUNNER_TEMP/homepage-catalog.json"
-          git add -- README.md 发布说明/历史版本.md 展示资源/homepage-20261023/brand-compat.svg 展示资源/homepage-20261023/brand-compact-compat.svg 展示资源/homepage-20261023/download-26.1.2.svg 展示资源/homepage-20261023/download-26.2.svg 展示资源/homepage-20261023/download-26.3.svg
-          for asset in brand-release.svg brand-compact-release.svg download-1.21.11-release.svg download-26.1.2-release.svg download-26.2-release.svg download-26.3-release.svg; do
+          git add -- README.md 发布说明/历史版本.md 展示资源/homepage-20261023/brand-compat.svg 展示资源/homepage-20261023/brand-compact-compat.svg 展示资源/homepage-20261023/download-26.2.svg 展示资源/homepage-20261023/download-26.3.svg
+          for asset in brand-release.svg brand-compact-release.svg download-1.21.11-release.svg download-26.2-release.svg download-26.3-release.svg; do
             file="展示资源/homepage-20261023/$asset"
             if [ -f "$file" ]; then git add -- "$file"; fi
           done
@@ -48,7 +48,7 @@ jobs:
               file="展示资源/theme/$asset"
               if [ -f "$file" ]; then git add -- "$file"; fi
             done
-            for game in 1.21.11 26.1.2 26.2 26.3; do
+            for game in 1.21.11 26.2 26.3; do
               file="展示资源/theme/download-$game-$theme.svg"
               if [ -f "$file" ]; then git add -- "$file"; fi
               file="展示资源/theme/download-$game-mac-$theme.svg"
