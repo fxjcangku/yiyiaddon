@@ -10,7 +10,7 @@
 
 # yiyiaddon
 
-Minecraft（我的世界）Java 版独立 Fabric 客户端自动化模组，支持 **Minecraft 1.21.11 / 26.2 / 26.3**，提供 **Windows x64** 与 **Mac x64（macOS ARM64）** 正式版安装包。核心覆盖星露谷自动农场、自动钓鱼与菜盒、全自动地图画、区域施工、多开独立换IP防关联、自动挖矿、自动附魔、自动村民交易、自动装龙息、内置 Baritone 自动寻路与全中文液态玻璃界面。
+Minecraft（我的世界）Java 版独立 Fabric 客户端自动化模组，支持 **Minecraft 1.21.11 / 26.2 / 26.3**，提供 **Windows x64** 与 **Mac x64（macOS ARM64）** 正式版安装包。核心覆盖星露谷自动农场、自动钓鱼与菜盒、自动酿酒（Brewery / BreweryX）、全自动地图画、区域施工、多开独立换IP防关联、自动挖矿、自动附魔、自动村民交易、自动装龙息、内置 Baritone 自动寻路与全中文液态玻璃界面。
 
 如果觉得好用，欢迎点击右上角 **Star** 收藏仓库，或点击 **Watch -> Custom -> Releases** 第一时间获取新版本发布提醒。
 
@@ -79,14 +79,14 @@ Minecraft（我的世界）Java 版独立 Fabric 客户端自动化模组，支�
 
 | 分类 | 核心模块 | 主要能力说明 |
 | --- | --- | --- |
-| 星露谷玩法服辅助 | 星露谷自动农场 / 星露谷自动钓鱼 / 星露谷菜盒 | 适配星露谷类自定义作物与钓鱼插件服，支持即熟即收、整区全熟、像素轨道自动钓鱼、每日收购清单自动取菜装盒、3D 永久分类仓库与自动补给卸货 |
+| 星露谷与酿酒玩法服辅助 | 星露谷自动农场 / 星露谷自动钓鱼 / 星露谷菜盒 / 自动酿酒（BreweryX） | 适配星露谷类自定义作物钓鱼服与 Brewery / BreweryX 酿酒插件服，支持即熟即收、整区全熟、像素轨道自动钓鱼、每日收购清单装盒、3D 永久分类仓库，以及一键扫酒坊、多锅定时熬煮、单颗荧石蒸馏、木桶陈酿、烟熏封口、多酒轮换与亲手录谱 |
 | 建筑与工程 | 全自动地图画 / 区域施工 | 支持地毯与平面方块全自动地图画建造、六向零镜像地图画拼墙纠偏、区域蛇形平推清理、矿洞搭桥与堵水填浆 |
 | 联机与多开管理 | 账号换IP防关联 / 首页切号 / 网络中转 | 主号物理网卡直连、小号独立端口分流不卡电脑、极光天际断线汉化与秒换节点重连、多开在线 Tab、校园网免费中转与服务器检测绕过 |
 | 日常采集与后勤 | 自动装龙息 / 自动挖矿 / 自动附魔 / 自动村民交易 / 自动农场 | 内置调教版 Baritone 自动寻路、左右手双持极速装龙息与避险撤离、自定义附魔书筛选、先卖后买村民交易循环、自动进食、自动补给与分类卸货 |
 | 任务编排与交互 | 定时任务 / 聊天增强 / 透视与通知 HUD | 支持定时大任务包、换班原箱归仓、消息分区搜索与快捷指令绑定、多主题液态玻璃界面与全模块实时统计 |
 
 - **联机与多开**：账号换IP防关联、极光天际智能重连、首页多账号切换、服务器检测绕过与发包防踢
-- **核心玩法**：星露谷菜盒与 3D 永久仓库、星露谷自动农场、星露谷自动钓鱼、区域施工（六向地图画拼墙与区域清理）、全自动地图画
+- **核心玩法**：自动酿酒（Brewery / BreweryX 全流程挂机）、星露谷菜盒与 3D 永久仓库、星露谷自动农场、星露谷自动钓鱼、区域施工（六向地图画拼墙与区域清理）、全自动地图画
 - **日常作业**：自动装龙息、自动挖矿、自动附魔、自动村民交易、自动农场、自动进食、物资补给与分类卸货
 - **任务与界面**：定时任务大任务包、聊天增强与快捷指令工作台、液态玻璃多开 Tab、圣诞跨年盛典主题、按服务器保存配置
 
@@ -215,7 +215,7 @@ Minecraft（我的世界）Java 版独立 Fabric 客户端自动化模组，支�
 **yiyiaddon** is a standalone **Minecraft Java Edition Fabric client automation mod** supporting **Minecraft 1.21.11, 26.2, and 26.3** on **Windows x64** and **macOS ARM64 (Apple Silicon)**.
 
 - **Built-in Baritone Pathfinding**: Ships with a tuned Baritone engine out of the box (remove any standalone Baritone JAR from `mods/` before launching).
-- **Farming, Fishing & Server Minigames**: Automated Stardew-style server farming, auto fishing with pixel-track minigame solver, harvest crate packing, 3D permanent warehouse indexing, and vanilla auto farming.
+- **Farming, Fishing & Brewing**: Automated Stardew-style server farming, auto fishing with pixel-track minigame solver, harvest crate packing, 3D permanent warehouse indexing, automated Brewery / BreweryX brewing (multi-cauldron boiling, single-glowstone distillation, barrel aging, sealing, and recipe recording), and vanilla auto farming.
 - **Mapart & Region Construction**: Automated carpet and flat-block mapart builder, 6-direction mapart wall alignment, region clearing, bridging, and fluid filling.
 - **Mining, Trading & Utility**: Auto mining, auto dragon breath collector, custom enchanted book auto enchanting, self-sustaining villager trading loops, auto eating, resupply, chest sorting, scheduled task packs, and multi-account IP isolation.
 - **Links**: [Official Website](https://www.yiyiaddon.asia/) | [Latest Releases](https://github.com/fxjcangku/yiyiaddon/releases/latest) | [Discussions](https://github.com/fxjcangku/yiyiaddon/discussions) | [Issue Tracker](https://github.com/fxjcangku/yiyiaddon/issues)
