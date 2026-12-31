@@ -10,7 +10,7 @@
 
 # yiyiaddon
 
-Minecraft（我的世界）Java 版独立 Fabric 客户端自动化模组，支持 **Minecraft 1.21.11 / 26.2 / 26.3**，提供 **Windows x64** 与 **Mac x64（macOS ARM64）** 正式版安装包。核心覆盖星露谷自动农场、自动钓鱼与菜盒、自动酿酒（Brewery / BreweryX）、全自动地图画、区域施工、多开独立换IP防关联、自动挖矿、自动附魔、自动村民交易、自动装龙息、内置 Baritone 自动寻路与全中文液态玻璃界面。
+Minecraft（我的世界）Java 版独立 Fabric 客户端自动化模组，支持 **Minecraft 1.21.11 / 26.2 / 26.3**，提供 **Windows x64** 与 **Mac x64（macOS ARM64）** 正式版安装包。核心覆盖自动酿酒（Brewery / BreweryX）与自动取奶、星露谷自动农场、星露谷钓鱼与自动钓鱼、星露谷菜盒、全自动地图画、区域挖掘与自动铺画、多开独立换IP防关联、反矿透种子挖矿与自动挖矿、自动附魔、自动村民交易、自动装龙息、内置 Baritone 自动寻路与全中文极简直开液态玻璃界面。
 
 如果觉得好用，欢迎点击右上角 **Star** 收藏仓库，或点击 **Watch -> Custom -> Releases** 第一时间获取新版本发布提醒。
 
@@ -24,14 +24,14 @@ Minecraft（我的世界）Java 版独立 Fabric 客户端自动化模组，支�
 <!-- homepage:brand:start -->
 <a href="https://github.com/fxjcangku/yiyiaddon/releases/latest#gh-light-mode-only">
   <picture>
-    <source media="(max-width: 640px)" srcset="展示资源/theme/brand-compact-light.svg?v=1.9-d8d51f0f">
-    <img src="展示资源/theme/brand-light.svg?v=1.9-a390be32" width="100%" alt="yiyiaddon · 独立 Fabric 客户端模组。最新正式版 1.9；Minecraft 1.21.11 / 26.2 / 26.3。Windows x64 正式版可下载；Mac x64（实际 ARM64） · 正式版可下载。">
+    <source media="(max-width: 640px)" srcset="展示资源/theme/brand-compact-light.svg?v=2.0-dd7c4c08">
+    <img src="展示资源/theme/brand-light.svg?v=2.0-9419573b" width="100%" alt="yiyiaddon · 独立 Fabric 客户端模组。最新正式版 2.0；Minecraft 1.21.11 / 26.2 / 26.3。Windows x64 正式版可下载；Mac x64（实际 ARM64） · 正式版可下载。">
   </picture>
 </a>
 <a href="https://github.com/fxjcangku/yiyiaddon/releases/latest#gh-dark-mode-only">
   <picture>
-    <source media="(max-width: 640px)" srcset="展示资源/theme/brand-compact-dark.svg?v=1.9-65262535">
-    <img src="展示资源/theme/brand-dark.svg?v=1.9-8682fd44" width="100%" alt="yiyiaddon · 独立 Fabric 客户端模组。最新正式版 1.9；Minecraft 1.21.11 / 26.2 / 26.3。Windows x64 正式版可下载；Mac x64（实际 ARM64） · 正式版可下载。">
+    <source media="(max-width: 640px)" srcset="展示资源/theme/brand-compact-dark.svg?v=2.0-ecbfc709">
+    <img src="展示资源/theme/brand-dark.svg?v=2.0-4a552f2b" width="100%" alt="yiyiaddon · 独立 Fabric 客户端模组。最新正式版 2.0；Minecraft 1.21.11 / 26.2 / 26.3。Windows x64 正式版可下载；Mac x64（实际 ARM64） · 正式版可下载。">
   </picture>
 </a>
 <!-- homepage:brand:end -->
@@ -50,18 +50,20 @@ Minecraft（我的世界）Java 版独立 Fabric 客户端自动化模组，支�
   <a href="https://github.com/fxjcangku/yiyiaddon/issues#gh-light-mode-only"><img src="展示资源/theme/nav-feedback-light.svg?v=d32fd15a" width="160" alt="问题反馈"></a><a href="https://github.com/fxjcangku/yiyiaddon/issues#gh-dark-mode-only"><img src="展示资源/theme/nav-feedback-dark.svg?v=b0d01d0b" width="160" alt="问题反馈"></a>
 </p>
 
-<!-- homepage:release-1.9:start -->
-### 1.9 正式更新
+<!-- homepage:release-2.0:start -->
+### 2.0 正式更新
 
-[![yiyiaddon 1.9 账号换IP防关联与皇家钟楼跨年盛典宣传海报](展示资源/yiyiaddon-1.9-promo-4k.jpg)](https://github.com/fxjcangku/yiyiaddon/releases/tag/v1.9)
+[![yiyiaddon 2.0 新岁开锅万酒自成与 2027 春节贺岁盛典宣传海报](展示资源/yiyiaddon-2.0-promo-4k.jpg)](https://github.com/fxjcangku/yiyiaddon/releases/tag/v2.0)
 
-1. **账号换IP双舱总控台、极光天际连接单舱与多开态势联动**：1 号主号自动绑定物理网卡直连原宽带零延迟，其余小号按 Clash Verge 或代理节点各自锁定专属独立端口，全程保持规则分流模式免开全局不卡电脑，同时支持手机 5G 热点第二网卡与国内家宽代理导入；配备进服前换 IP 实测安全门禁与局内换节点自动断线保护；全新极光天际单舱实时展示四步连接进度与内嵌服务器材质包下载条，断线页完整汉化并支持一键秒换低延迟节点重连，液态玻璃 Tab 同步展示同机多开账号在线态势。
-2. **星露谷菜盒、真 3D 永久分类仓库与公共极速批量存取**：上线「星露谷菜盒」模块，凌晨静默刷新今日收购清单，日常走过箱子自动识别多级漏斗底箱并支持同作物多星级合箱共享与按箱独立切换，配备 27 格彩色潜影盒开盖预演、收益成本三卡账本、缺货停机常驻红框空箱 ESP 与移动中极速批量取菜装盒；新增跨模块复用的真 3D 自由视角永久分类仓库与单屏障高速二分精确取物接口。
-3. **区域施工二合一、自动装龙息与圣诞跨年盛典全 UI 联动**：上线「区域施工」二合一模块（支持南、北、东、西、地板与天花板六向零镜像地图画拼墙纠偏，以及从上往下蛇形平推、矿洞搭桥与堵水填浆）与「自动装龙息」模块（支持全自动挂机与手动走位靠近秒装双模式、左右手 128 瓶双持极速互装、挖 L 洞封门及禁挖领地躲黑曜石柱盲区或无柱防虚空撤离双避险）；上线年度可复用「圣诞与跨年盛典」金红缎带主题，联动主界面、三类灵动岛、模块 HUD、聊天增强与多开 Tab，右上角一键自由切回原主题。
-4. **全模块深度升级与跨平台高频修复**：星露谷钓鱼升级全模式隔服 Boss 栏像素轨道小游戏（支持转视角颜色匹配点击、快速连点、鱼跃潜行压竿与缠草脱困）与贴地鱼标 ESP；星露谷双农场新增即熟即收与整区全熟一键切换、大田自动分多种菜、2D 空间沙盘双击连片框选与 36 组留种上限；自动农场升级蛇形暴力连收，自动村民交易新增先卖后买自给循环，定时任务新增大任务包、换班原箱归仓与关闭模块后自动传送，透视升级护眼零残框视锥合批，首页新增微软正版与离线紧凑切号及透明皮肤无黑块支持，并全面修复 Windows 启动器隔离、提权代理扫描挂载与飞行灵魂出窍断控等问题。
+**提前祝全体 yiyiaddon 玩家 2027 新年快乐，新岁开锅万酒自成，愿大家新岁挂机顺遂、酒满仓盈。**
 
-[查看完整 1.9 更新说明](https://github.com/fxjcangku/yiyiaddon/releases/tag/v1.9)
-<!-- homepage:release-1.9:end -->
+1. **Brewery / BreweryX 全自动酿酒与自动取奶新模块**：全新上线「自动酿酒」与「自动取奶」双模块，完整打通 `2x2` 无限水自动舀水灌锅、精确按酒谱投料与最大 36 锅并发定时熬煮、酿造台单颗荧石蒸馏、大小木桶异形立体晶框识别陈酿、密封归仓与废酒自动分流闭环，缺奶可自动联动前往牛棚现挤补料；内置插件官方 23 款中英双语酒谱与多服云端酒谱（支持星级识别与巨大作物保护），配备 1500+ 物品自定义酒谱编辑器与首屏可点击 5 站器皿产线看板。
+2. **2027 丁未瑞羊新春主题、一屏四层全新首页与唯一单舱播报 HUD**：上线「2027 丁未瑞羊新春」全界面联动主题与新默认「深色 极光紫」主题（节后自动收起节日装饰并切换为深色极光紫默认主题，浅色主题升级温润护眼灰阶），涵盖顶沿风感六角琉璃宫灯串、标题东方毛玻璃挂件、像素瑞羊盘角帽与进服烟花动画音效；首页升级一屏四层紧凑工作台、一体四段快捷胶囊坞、静止完整公告与双层景深柔波活跃曲线，新增后台取证结案游戏内弹窗提醒、开发者私信未读红点与崩溃闪退取证无损抢救重传；右下角多框通知全面整合为唯一恒宽单舱播报 HUD。
+3. **全仓 42 模块极简直开配置台、双片毛玻璃图标、三栏选择器与真 3D 绑点大沙盘**：主面板升级左栏 8 大分类手风琴折叠树与固定窗口高度零跳动，全模块统一提供「极简直开（按玩法动态仅留必填步骤与常用项） / 专业完整（五段标准排序）」双模式；全界面图标统一升级极简无框双片毛玻璃图标并实时跟随主题变色，目标选择器全面升级常驻已选清单的「三栏精选指挥台」，带点位与选区的模块统一接入步骤向导及满屏无黑边真 3D / 2D 起伏地形纯鼠标绑点大弹窗（与回世界手动准星绑点双通道并存），全界面清零省略号截断。
+4. **区域挖掘与自动铺画独立双模块、地图画多号对向合铺、自动钓鱼与反矿透防巡查种子挖矿**：原区域施工正式拆分为高速批处理的「区域挖掘」与支持免拼后缀直贴及三档自动拆画的「自动铺画」；全自动地图画新增整文件夹批量连打、可选「开工角落」与「多号对向合铺」、铁砧改名、陷阱箱冲水免绑画与飞行改图落地快拆闭环；上线独立「自动钓鱼」模块并将星露谷钓鱼 20 余种复合小游戏收口为单一总开关；攻克反矿透假矿服种子挖矿死锁并新增「防反作弊伪装」拟人鱼骨巷道与巡查演戏，21 个点位模块支持按账号三档隔离与跨维度免重选；新增聊天框鸿蒙字体、清透烟熏液态玻璃 Tab 与实体自动查余额，并全面修复 MC 26.3 鼠标键位、猪人塔杀戮停刀与多模组协议兼容。
+
+[查看完整 2.0 更新说明](https://github.com/fxjcangku/yiyiaddon/releases/tag/v2.0)
+<!-- homepage:release-2.0:end -->
 
 ## 模组简介与支持版本
 
@@ -79,16 +81,16 @@ Minecraft（我的世界）Java 版独立 Fabric 客户端自动化模组，支�
 
 | 分类 | 核心模块 | 主要能力说明 |
 | --- | --- | --- |
-| 星露谷与酿酒玩法服辅助 | 星露谷自动农场 / 星露谷自动钓鱼 / 星露谷菜盒 / 自动酿酒（BreweryX） | 适配星露谷类自定义作物钓鱼服与 Brewery / BreweryX 酿酒插件服，支持即熟即收、整区全熟、像素轨道自动钓鱼、每日收购清单装盒、3D 永久分类仓库，以及一键扫酒坊、多锅定时熬煮、单颗荧石蒸馏、木桶陈酿、烟熏封口、多酒轮换与亲手录谱 |
-| 建筑与工程 | 全自动地图画 / 区域施工 | 支持地毯与平面方块全自动地图画建造、六向零镜像地图画拼墙纠偏、区域蛇形平推清理、矿洞搭桥与堵水填浆 |
-| 联机与多开管理 | 账号换IP防关联 / 首页切号 / 网络中转 | 主号物理网卡直连、小号独立端口分流不卡电脑、极光天际断线汉化与秒换节点重连、多开在线 Tab、校园网免费中转与服务器检测绕过 |
-| 日常采集与后勤 | 自动装龙息 / 自动挖矿 / 自动附魔 / 自动村民交易 / 自动农场 | 内置调教版 Baritone 自动寻路、左右手双持极速装龙息与避险撤离、自定义附魔书筛选、先卖后买村民交易循环、自动进食、自动补给与分类卸货 |
-| 任务编排与交互 | 定时任务 / 聊天增强 / 透视与通知 HUD | 支持定时大任务包、换班原箱归仓、消息分区搜索与快捷指令绑定、多主题液态玻璃界面与全模块实时统计 |
+| 星露谷与酿酒玩法服辅助 | 自动酿酒（BreweryX） / 自动取奶 / 星露谷双农场 / 星露谷钓鱼 / 星露谷菜盒 | 原生适配 Brewery / BreweryX 全流程挂机（最大 36 锅定时熬煮、单荧石蒸馏、大小木桶陈酿、密封归仓、内置 23 款官方与云端酒谱及缺奶联动现挤），支持星露谷即熟即收与整区全熟、20 余种复合小游戏一键全自动钓鱼、每日收购清单装盒与 3D 永久分类仓库 |
+| 建筑与工程 | 全自动地图画 / 区域挖掘 / 自动铺画 | 支持整文件夹批量地图画建造、铁砧自动改名与飞行改图落地快拆，支持六向零镜像按后缀免拼直贴与三档自动拆画，以及高速批处理区域削平挖坑与搭桥填海 |
+| 联机与多开管理 | 账号换IP防关联 / 多号点位隔离 / 网络中转 | 主号物理网卡直连、小号独立端口分流不卡电脑、极光天际断线汉化与秒换节点重连、21 模块按账号点位隔离与跨维度免重选、清透烟熏液态玻璃 Tab、校园网免费中转与服务器检测绕过 |
+| 日常采集与后勤 | 自动钓鱼 / 自动挖矿（含反矿透种子挖矿） / 自动装龙息 / 自动附魔 / 自动村民交易 / 自动农场 | 内置调教版 Baritone 自动寻路，支持原版与 mcMMO 自动钓鱼、反矿透假矿服种子挖矿自动识别模型与破壁验矿、双持极速装龙息、多页诅咒识别附魔、先卖后买村民交易、自动进食与自动卸货 |
+| 任务编排与交互 | 极简直开配置台 / 真 3D 绑点大沙盘 / 定时任务 / 聊天增强 / 唯一单舱 HUD | 全模块极简直开与专业完整双模式、满屏真 3D 起伏地形绑点弹窗、三栏精选指挥台选择器、聊天框鸿蒙字体、实体自动查余额、2027 瑞羊新春主题与深色极光紫默认主题 |
 
-- **联机与多开**：账号换IP防关联、极光天际智能重连、首页多账号切换、服务器检测绕过与发包防踢
-- **核心玩法**：自动酿酒（Brewery / BreweryX 全流程挂机）、星露谷菜盒与 3D 永久仓库、星露谷自动农场、星露谷自动钓鱼、区域施工（六向地图画拼墙与区域清理）、全自动地图画
-- **日常作业**：自动装龙息、自动挖矿、自动附魔、自动村民交易、自动农场、自动进食、物资补给与分类卸货
-- **任务与界面**：定时任务大任务包、聊天增强与快捷指令工作台、液态玻璃多开 Tab、圣诞跨年盛典主题、按服务器保存配置
+- **联机与多开**：账号换IP防关联、极光天际智能重连、首页多账号切换、21 模块按账号点位隔离、服务器检测绕过与发包防踢
+- **核心玩法**：自动酿酒（Brewery / BreweryX 全流程挂机）与自动取奶、星露谷菜盒与 3D 永久仓库、星露谷双农场、星露谷钓鱼与独立自动钓鱼、区域挖掘、自动铺画（含自动拆画）、全自动地图画
+- **日常作业**：反矿透种子挖矿与自动挖矿、自动装龙息、自动附魔、自动村民交易、自动农场、自动进食、自动卸货与物资补给
+- **任务与界面**：全模块极简直开配置台、真 3D 绑点大沙盘、定时任务大任务包、聊天增强鸿蒙字体、清透烟熏液态玻璃 Tab、实体自动查余额、唯一单舱播报 HUD、2027 瑞羊新春主题与深色极光紫默认主题
 
 **支持系统**：Windows x64 / Mac x64（实际 macOS ARM64）
 
@@ -121,7 +123,7 @@ Minecraft（我的世界）Java 版独立 Fabric 客户端自动化模组，支�
 ### <img src="展示资源/icons/octicons/download-24.svg?v=b106e607" width="24" height="24" alt=""> 下载与安装
 
 <!-- homepage:downloads:start -->
-当前正式版 **1.9** · 选择与你的 Minecraft 版本一致的安装包。
+当前正式版 **2.0** · 选择与你的 Minecraft 版本一致的安装包。
 
 **Windows x64 与 Mac x64 分别下载** · 每个按钮只对应同一游戏版本与同一正式 Release 的真实附件 缺失平台保持待发布
 
@@ -131,16 +133,16 @@ Minecraft（我的世界）Java 版独立 Fabric 客户端自动化模组，支�
 <table align="center">
 <tbody><tr>
 <td width="25%" valign="top">
-<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.9/yiyiaddon-1.9-1.21.11-win64.jar#gh-light-mode-only"><img src="展示资源/theme/download-1.9-1.21.11-windows-light.svg?v=481c7459" width="220" alt="下载 Windows x64 · Minecraft 1.21.11 · yiyiaddon 1.9"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.9/yiyiaddon-1.9-1.21.11-win64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-1.9-1.21.11-windows-dark.svg?v=a6b68cbe" width="220" alt="下载 Windows x64 · Minecraft 1.21.11 · yiyiaddon 1.9"></a><br>
-<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.9/yiyiaddon-1.9-1.21.11-mac64.jar#gh-light-mode-only"><img src="展示资源/theme/download-1.9-1.21.11-mac-light.svg?v=55b3127f" width="220" alt="下载 Mac x64 · Minecraft 1.21.11 · yiyiaddon 1.9 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.9/yiyiaddon-1.9-1.21.11-mac64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-1.9-1.21.11-mac-dark.svg?v=5cbf83f9" width="220" alt="下载 Mac x64 · Minecraft 1.21.11 · yiyiaddon 1.9 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a>
+<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v2.0/yiyiaddon-2.0-1.21.11-win64.jar#gh-light-mode-only"><img src="展示资源/theme/download-2.0-1.21.11-windows-light.svg?v=7bad1962" width="220" alt="下载 Windows x64 · Minecraft 1.21.11 · yiyiaddon 2.0"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v2.0/yiyiaddon-2.0-1.21.11-win64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-2.0-1.21.11-windows-dark.svg?v=325d409d" width="220" alt="下载 Windows x64 · Minecraft 1.21.11 · yiyiaddon 2.0"></a><br>
+<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v2.0/yiyiaddon-2.0-1.21.11-mac64.jar#gh-light-mode-only"><img src="展示资源/theme/download-2.0-1.21.11-mac-light.svg?v=f60a805c" width="220" alt="下载 Mac x64 · Minecraft 1.21.11 · yiyiaddon 2.0 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v2.0/yiyiaddon-2.0-1.21.11-mac64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-2.0-1.21.11-mac-dark.svg?v=453fcd29" width="220" alt="下载 Mac x64 · Minecraft 1.21.11 · yiyiaddon 2.0 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a>
 </td>
 <td width="25%" valign="top">
-<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.9/yiyiaddon-1.9-26.2-win64.jar#gh-light-mode-only"><img src="展示资源/theme/download-1.9-26.2-windows-light.svg?v=527f7971" width="220" alt="下载 Windows x64 · Minecraft 26.2 · yiyiaddon 1.9"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.9/yiyiaddon-1.9-26.2-win64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-1.9-26.2-windows-dark.svg?v=32560fa9" width="220" alt="下载 Windows x64 · Minecraft 26.2 · yiyiaddon 1.9"></a><br>
-<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.9/yiyiaddon-1.9-26.2-mac64.jar#gh-light-mode-only"><img src="展示资源/theme/download-1.9-26.2-mac-light.svg?v=d9d34981" width="220" alt="下载 Mac x64 · Minecraft 26.2 · yiyiaddon 1.9 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.9/yiyiaddon-1.9-26.2-mac64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-1.9-26.2-mac-dark.svg?v=da8c3b2d" width="220" alt="下载 Mac x64 · Minecraft 26.2 · yiyiaddon 1.9 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a>
+<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v2.0/yiyiaddon-2.0-26.2-win64.jar#gh-light-mode-only"><img src="展示资源/theme/download-2.0-26.2-windows-light.svg?v=f1da1b84" width="220" alt="下载 Windows x64 · Minecraft 26.2 · yiyiaddon 2.0"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v2.0/yiyiaddon-2.0-26.2-win64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-2.0-26.2-windows-dark.svg?v=fc819cfc" width="220" alt="下载 Windows x64 · Minecraft 26.2 · yiyiaddon 2.0"></a><br>
+<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v2.0/yiyiaddon-2.0-26.2-mac64.jar#gh-light-mode-only"><img src="展示资源/theme/download-2.0-26.2-mac-light.svg?v=b6d84f80" width="220" alt="下载 Mac x64 · Minecraft 26.2 · yiyiaddon 2.0 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v2.0/yiyiaddon-2.0-26.2-mac64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-2.0-26.2-mac-dark.svg?v=3f6f5a32" width="220" alt="下载 Mac x64 · Minecraft 26.2 · yiyiaddon 2.0 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a>
 </td>
 <td width="25%" valign="top">
-<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.9/yiyiaddon-1.9-26.3-win64.jar#gh-light-mode-only"><img src="展示资源/theme/download-1.9-26.3-windows-light.svg?v=54d62007" width="220" alt="下载 Windows x64 · Minecraft 26.3 · yiyiaddon 1.9"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.9/yiyiaddon-1.9-26.3-win64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-1.9-26.3-windows-dark.svg?v=9779c123" width="220" alt="下载 Windows x64 · Minecraft 26.3 · yiyiaddon 1.9"></a><br>
-<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.9/yiyiaddon-1.9-26.3-mac64.jar#gh-light-mode-only"><img src="展示资源/theme/download-1.9-26.3-mac-light.svg?v=c1cdc951" width="220" alt="下载 Mac x64 · Minecraft 26.3 · yiyiaddon 1.9 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v1.9/yiyiaddon-1.9-26.3-mac64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-1.9-26.3-mac-dark.svg?v=cb5c35fd" width="220" alt="下载 Mac x64 · Minecraft 26.3 · yiyiaddon 1.9 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a>
+<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v2.0/yiyiaddon-2.0-26.3-win64.jar#gh-light-mode-only"><img src="展示资源/theme/download-2.0-26.3-windows-light.svg?v=57faf784" width="220" alt="下载 Windows x64 · Minecraft 26.3 · yiyiaddon 2.0"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v2.0/yiyiaddon-2.0-26.3-win64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-2.0-26.3-windows-dark.svg?v=84b1430a" width="220" alt="下载 Windows x64 · Minecraft 26.3 · yiyiaddon 2.0"></a><br>
+<a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v2.0/yiyiaddon-2.0-26.3-mac64.jar#gh-light-mode-only"><img src="展示资源/theme/download-2.0-26.3-mac-light.svg?v=0c81f9c0" width="220" alt="下载 Mac x64 · Minecraft 26.3 · yiyiaddon 2.0 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a><a href="https://github.com/fxjcangku/yiyiaddon/releases/download/v2.0/yiyiaddon-2.0-26.3-mac64.jar#gh-dark-mode-only"><img src="展示资源/theme/download-2.0-26.3-mac-dark.svg?v=17789f5d" width="220" alt="下载 Mac x64 · Minecraft 26.3 · yiyiaddon 2.0 · 实际 ARM64，需要 ARM64 Java，不支持 Intel Mac"></a>
 </td>
 </tr></tbody>
 </table>
@@ -150,8 +152,8 @@ Minecraft（我的世界）Java 版独立 Fabric 客户端自动化模组，支�
 **Mac x64** 是页面展示名，实际支持 **macOS ARM64**，请使用 **ARM64 Java**；Intel Mac 不在当前支持范围。请按上方各游戏版本标注的平台下载安装包；仅标注 Windows x64 的附件不适用于 Mac。完整要求见 [安装指南](安装指南.md)。
 
 <p align="center">
-<a href="安装指南.md#gh-light-mode-only"><picture><source media="(max-width: 640px)" srcset="展示资源/theme/panel-environment-platforms-compact-light.svg?v=1.9-cb2ba3e2"><img src="展示资源/theme/panel-environment-platforms-light.svg?v=1.9-eb8480c1" width="100%" alt="Windows x64 正式版可下载；Mac x64（实际 ARM64） · 正式版可下载。Fabric Loader 0.19.5+；Minecraft 1.21.11 使用 Java 21，26 系列使用 Java 25；Mac 需 ARM64 Java。"></picture></a>
-<a href="安装指南.md#gh-dark-mode-only"><picture><source media="(max-width: 640px)" srcset="展示资源/theme/panel-environment-platforms-compact-dark.svg?v=1.9-ca3c9ca8"><img src="展示资源/theme/panel-environment-platforms-dark.svg?v=1.9-9a233f39" width="100%" alt="Windows x64 正式版可下载；Mac x64（实际 ARM64） · 正式版可下载。Fabric Loader 0.19.5+；Minecraft 1.21.11 使用 Java 21，26 系列使用 Java 25；Mac 需 ARM64 Java。"></picture></a>
+<a href="安装指南.md#gh-light-mode-only"><picture><source media="(max-width: 640px)" srcset="展示资源/theme/panel-environment-platforms-compact-light.svg?v=2.0-cb2ba3e2"><img src="展示资源/theme/panel-environment-platforms-light.svg?v=2.0-eb8480c1" width="100%" alt="Windows x64 正式版可下载；Mac x64（实际 ARM64） · 正式版可下载。Fabric Loader 0.19.5+；Minecraft 1.21.11 使用 Java 21，26 系列使用 Java 25；Mac 需 ARM64 Java。"></picture></a>
+<a href="安装指南.md#gh-dark-mode-only"><picture><source media="(max-width: 640px)" srcset="展示资源/theme/panel-environment-platforms-compact-dark.svg?v=2.0-ca3c9ca8"><img src="展示资源/theme/panel-environment-platforms-dark.svg?v=2.0-9a233f39" width="100%" alt="Windows x64 正式版可下载；Mac x64（实际 ARM64） · 正式版可下载。Fabric Loader 0.19.5+；Minecraft 1.21.11 使用 Java 21，26 系列使用 Java 25；Mac 需 ARM64 Java。"></picture></a>
 </p>
 
 #### <img src="展示资源/icons/octicons/package-24.svg?v=3fe57ae5" width="24" height="24" alt=""> 三步完成安装
@@ -215,9 +217,9 @@ Minecraft（我的世界）Java 版独立 Fabric 客户端自动化模组，支�
 **yiyiaddon** is a standalone **Minecraft Java Edition Fabric client automation mod** supporting **Minecraft 1.21.11, 26.2, and 26.3** on **Windows x64** and **macOS ARM64 (Apple Silicon)**.
 
 - **Built-in Baritone Pathfinding**: Ships with a tuned Baritone engine out of the box (remove any standalone Baritone JAR from `mods/` before launching).
-- **Farming, Fishing & Brewing**: Automated Stardew-style server farming, auto fishing with pixel-track minigame solver, harvest crate packing, 3D permanent warehouse indexing, automated Brewery / BreweryX brewing (multi-cauldron boiling, single-glowstone distillation, barrel aging, sealing, and recipe recording), and vanilla auto farming.
-- **Mapart & Region Construction**: Automated carpet and flat-block mapart builder, 6-direction mapart wall alignment, region clearing, bridging, and fluid filling.
-- **Mining, Trading & Utility**: Auto mining, auto dragon breath collector, custom enchanted book auto enchanting, self-sustaining villager trading loops, auto eating, resupply, chest sorting, scheduled task packs, and multi-account IP isolation.
+- **Brewing, Farming & Fishing**: Automated Brewery / BreweryX brewing (up to 36-cauldron concurrent boiling, single-glowstone distillation, barrel aging, sealing, 23 built-in + cloud recipes, custom recipe editor, and linked auto cow milking), Stardew-style server farming, 20+ composite fishing minigames solver plus standalone vanilla/mcMMO auto fishing, harvest crate packing, and 3D permanent warehouse indexing.
+- **Mapart, Region Excavation & Map Wall**: Folder-batch carpet and flat-block mapart builder with anvil auto-renaming and airborne-to-ground fast carpet repair, standalone high-speed Region Excavation, and 6-direction Auto Map Wall placement & dismantling.
+- **Anti-Xray Seed Mining, Trading & 2.0 Liquid Glass UI**: Anti-xray server seed mining with auto Paper/Vanilla worldgen detection, auto dragon breath collector, custom enchanted book auto enchanting, self-sustaining villager trading, scheduled task packs, multi-account IP & point isolation, HarmonyOS chat font, automatic player balance lookup, Minimalist Quick-Start + 3D terrain point-binding UI, and 2027 Year of the Ram festive theme.
 - **Links**: [Official Website](https://www.yiyiaddon.asia/) | [Latest Releases](https://github.com/fxjcangku/yiyiaddon/releases/latest) | [Discussions](https://github.com/fxjcangku/yiyiaddon/discussions) | [Issue Tracker](https://github.com/fxjcangku/yiyiaddon/issues)
 
 If you find **yiyiaddon** useful, consider starring this repository to follow new releases.

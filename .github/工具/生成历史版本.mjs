@@ -27,6 +27,12 @@ export function buildReleaseHistory({ catalog, latest, repository, root }) {
     const parts = Object.fromEntries(dateFormat.formatToParts(new Date(release.published_at)).map(part => [part.type, part.value]));
     return `${parts.year}-${parts.month}-${parts.day} ${parts.hour}:${parts.minute}`;
   };
+  const gameOrder = ['1.21.11', '26.1.2', '26.2', '26.3'];
+  const compareGame = (a, b) => {
+    const ia = gameOrder.indexOf(a), ib = gameOrder.indexOf(b);
+    if (ia >= 0 || ib >= 0) return (ia < 0 ? 999 : ia) - (ib < 0 ? 999 : ib);
+    return a.localeCompare(b, 'en', { numeric: true });
+  };
   // 仅提取兼容表的版本列，不把正文中的“暂无下载／测试中”版本算进支持范围。
   const declaredGames = body => {
     const clean = value => value.trim().replaceAll('**', '').replaceAll('__', '').replaceAll('`', '');
@@ -46,14 +52,14 @@ export function buildReleaseHistory({ catalog, latest, repository, root }) {
         if (/^\d+(?:\.\d+)+$/.test(row[gameColumn] || '')) result.add(row[gameColumn]);
       }
     }
-    return [...result].sort((a, b) => a.localeCompare(b, 'en', { numeric: true }));
+    return [...result].sort(compareGame);
   };
   const packageAssets = release => publishedPackageAssets(release, { includePrerelease: true, allowLegacyZip: true });
   const row = release => {
     const assets = packageAssets(release);
     const declared = declaredGames(release.body);
     const games = declared.length ? declared.join(' / ') : assets.some(asset => asset.game)
-      ? `附件标注：${[...new Set(assets.map(asset => asset.game).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'en', { numeric: true })).join(' / ')}` : '原说明未明确声明';
+      ? `附件标注：${[...new Set(assets.map(asset => asset.game).filter(Boolean))].sort(compareGame).join(' / ')}` : '原说明未明确声明';
     const summary = String(release.name || '').split(/[｜|]/).slice(1).join(' · ').trim()
       .replace(/^(?:正式版|测试版)(?:\s*[·•—-]\s*|\s*$)/, '');
     const current = release.tag_name === latest.tag_name ? ' · 当前推荐' : '';
@@ -65,7 +71,7 @@ export function buildReleaseHistory({ catalog, latest, repository, root }) {
       : '无附件 · **仅更新记录**';
     if (assets.length) {
       attachment = ['JAR', 'ZIP'].filter(format => assets.some(asset => asset.format === format)).map(format => {
-        const group = assets.filter(asset => asset.format === format).sort((a, b) => (a.game || a.name).localeCompare(b.game || b.name, 'en', { numeric: true }) || ((a.target === 'mac-arm64') - (b.target === 'mac-arm64')));
+        const group = assets.filter(asset => asset.format === format).sort((a, b) => compareGame(a.game || a.name, b.game || b.name) || ((a.target === 'mac-arm64') - (b.target === 'mac-arm64')));
         return `**${format} × ${group.length}**${format === 'ZIP' ? '（需解压）' : ''}<br>`
           + group.map(asset => `[${label(asset.game + (asset.target === 'desktop' ? ' · Windows x64 / Mac x64（ARM64）' : asset.suffix === 'mac64' ? ' · Mac x64（ARM64）' : asset.suffix === 'win64' ? ' · Windows x64' : ''))}](${asset.browser_download_url})`).join(' · ');
       }).join('<br>');
